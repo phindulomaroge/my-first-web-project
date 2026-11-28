@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9ff;
+    color: #263047;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background: #172554;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #c4b5fd;
+}
+
+/* Welcome section */
+.hero {
+    background: linear-gradient(135deg, #172554, #5145a8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+button {
+    background: #a78bfa;
+    color: #172554;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+button:hover {
+    background: white;
+}
+
+/* Main sections */
+section:not(.hero) {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 45px 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+section h2 {
+    color: #5145a8;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+section p {
+    max-width: 650px;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: inline-block;
+    background: #ede9fe;
+    color: #5145a8;
+    padding: 10px 18px;
+    border-radius: 20px;
+    margin: 7px;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details p {
+    margin: 12px;
+}
+
+.contact-details a {
+    color: #5145a8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
